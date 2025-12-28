@@ -1,0 +1,14 @@
+/env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.cache/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
